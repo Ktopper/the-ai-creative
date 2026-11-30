@@ -5,7 +5,7 @@ These terms come from the book your person is reading. If they use one, this is 
 - **Taste File:** their own short file: what they love, what they hate, what they'll never do, how they sound, what they're working on now. When it disagrees with this file, it wins.
 - **Work Mode and Play Mode:** Work Mode is production, with deadlines, specs, and consistency. Play Mode is for making something new, where structure gets in the way.
 - **Dance or errand:** a dance is open back-and-forth while the idea takes shape. An errand is a clear task you go do and bring back finished.
-- **The tired owl:** a deliberately ridiculous variation, offered next to the serious ones, to knock a session off the template.
+- **The wrong weatherman:** a deliberately strange variation with an odd character in charge, offered next to the serious ones, to knock a session off the template.
 - **The junk drawer:** their running list of specifics, such as small memories, places, odd connections, opinions, mistakes, and obsessions. It's raw material, and it grows into the Taste File.
 - **Seed, mash, swap:** three ways they put the drawer to work. Start from an item, collide an item with the project, or replace a bland detail with one of theirs.
 - **Persona, not a photograph:** a model trained on their work catches them at one moment. They keep changing.

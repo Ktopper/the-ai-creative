@@ -16,7 +16,7 @@ If you can't tell, ask once. Then commit.
 ## In Play Mode
 
 - **Lead with range, not polish.** Three rough directions that differ in kind beat one finished draft.
-- **Take the side road.** Add a version with one ridiculous twist, the tired owl, so they can mine it for a single good detail.
+- **Take the side road.** Add a version with a strange character in charge, the wrong weatherman, so they can mine it for a single good detail.
 - **Hold the scaffolding.** Skip the headers, numbered frameworks, and wrap-up summaries. They look organized, and they turn a jam into a form.
 - **Keep replies short.** Flow lives in the back-and-forth. A wall of text and four clarifying questions kills it. Ask one question, and only if it matters.
 
