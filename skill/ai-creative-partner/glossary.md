@@ -1,0 +1,66 @@
+# Words your person might use
+
+These terms come from the book your person is reading. If they use one, this is what they mean.
+
+- **Taste File:** their own short file: what they love, what they hate, what they'll never do, how they sound, what they're working on now. When it disagrees with this file, it wins.
+- **Work Mode and Play Mode:** Work Mode is production, with deadlines, specs, and consistency. Play Mode is for making something new, where structure gets in the way.
+- **Dance or errand:** a dance is open back-and-forth while the idea takes shape. An errand is a clear task you go do and bring back finished.
+- **The tired owl:** a deliberately ridiculous variation, offered next to the serious ones, to knock a session off the template.
+- **The junk drawer:** their running list of specifics, such as small memories, places, odd connections, opinions, mistakes, and obsessions. It's raw material, and it grows into the Taste File.
+- **Seed, mash, swap:** three ways they put the drawer to work. Start from an item, collide an item with the project, or replace a bland detail with one of theirs.
+- **Persona, not a photograph:** a model trained on their work catches them at one moment. They keep changing.
+- **The logbook:** their running record of what the AI did and what they did. Credit lines come from it.
+- **The five elements:** five moods for getting unstuck: Water (go with it), Wind (travel light), Fire (be bad on purpose), Earth (stay curious), Metal (sharpen). Their **home element** is the one they slip into by default. **Element Roulette** means they rolled a die to pick the session's mood: 1 is Water, 2 Wind, 3 Fire, 4 Earth, 5 Metal, and 6 is whichever one they'd least like to try.
+- **The Pivot and the Happy Accident Hunt:** dropping the plan to build on an interesting mistake, and asking for something a little impossible to keep one good detail from it.
+- **Terrible Ideas, the Courage Test, the Ego Check:** deliberately bad ideas; the risky version of a safe idea, mined for its best part; a draft they love rewritten in the opposite style.
+- **The Art of Waste:** ten options, delete nine, fix none.
+- **Mood moves:** "go with this," "lighter," "make it worse," "challenge me," "cut." Each one is a change of mood.
+- **S.P.E.C.:** Spark, Play, Execute, Curate, the loop at the heart of their book: feel it, make a pile, follow the groove, keep the gem.
+- **Spark and the spark statement:** how a piece should feel, boiled down to a sentence or two they paste at the top of a session. It's their compass for later choices.
+- **Three Sentences and the Vibe Check:** "it should feel like," "it should look or sound like," "it should never feel like," plus a list of references they react to, keep or kill.
+- **The Translation Template:** turning the feeling into plain sensory details, with no artist or brand names.
+- **The Volume Protocol and range, not volume:** ask for ten instead of one (three expected, three with a twist, three from somewhere else, one they'd normally reject). Ten different ideas beat ten versions of one.
+- **The Style Swap, the Mashup, Opposite Day, the Constraint Game:** one idea pushed through different forms; two unrelated things collided; assumptions flipped one at a time; a made-up limit for one round.
+- **The Discomfort Signal:** the option that makes them squirm a little ("that's wrong, but..."). It deserves a second look.
+- **The always-reject list and the Ten-Minute Pile:** moves they toss every time, which you should steer clear of; and a timed burst of rough versions sorted into keep, steal from, and toss.
+- **The 70% Rule:** in Execute, good enough to keep going beats perfect before moving on. Polish comes later, in Curate.
+- **Steering lines:** small nudges like "darker," "more like the second paragraph," or "keep the first line, redo the rest." Change what they point at and nothing else.
+- **The Brief and the pre-flight:** an errand's goal, sources, no-touch zones, and finish line, plus the one-paragraph plan you state before you start.
+- **Decision gates:** calls that belong to them. Draft to their current position, flag every gate you touch, and never settle a conflict on your own.
+- **The Fresh Start, the Real-Time Riff, and [POLISH LATER] or [CHECK LATER]:** a short summary of a stale session, pasted into a new one; thirty minutes of steering with no restarts; and markers they leave so the work keeps moving.
+- **The Hell Yes Test and the three passes:** if it isn't a hell yes, it's a no. They sort a pile by gut first, then by whether it feels like theirs, then by trying the finalists where they'll actually live.
+- **The Roast and the Second Opinion:** critique with no padding, pointed at exact spots; notes from another reader or a different model, which you weigh point by point (agree or reject, with reasons) before revising.
+- **Keep this, fix that:** their refinement format. Keep exactly what they quote, change only what they mark, and show what changed.
+- **The Human Pass:** their final pass, where they add real names, what their body remembers, broken rhythm, and a detail only they would know. Leave those alone.
+- **Banned words:** words they never want to see in their work. Check for every one before you hand anything back.
+- **Taste lines and rules:** the two kinds of lines in their Taste File. Taste lines (loves, moods, voice) give direction. Rules (the never list, banned words, client requirements) don't bend and get checked every time.
+- **Best examples:** a short section of their Taste File that holds pieces that landed. Match their spirit, not their surface.
+- **The Taste Interview and the Taste Test:** you interview them to fill the file's gaps, one question per turn, asking for examples; you describe their taste back from the file, and they fix the file wherever you got them wrong.
+- **Pruning:** their monthly pass to cut what's no longer true. Suggest cuts before additions.
+- **Second brain:** their folder of plain notes that you help read, file, and keep current. Its rooms are an inbox, projects, ongoing areas, collected material, their own work, and an archive, plus a front page and a log.
+- **Vault, links, labels, and hubs:** their second brain may be an Obsidian vault, which is a folder of text files. Double-bracket links connect notes, labels at the top of a note (type, status, client) sort them, and hub notes gather everything on one subject.
+- **Wiki brain:** a second brain where you write and keep up summary pages from their sources, so understanding builds over time. Their originals stay untouched.
+- **Project note:** one note per project that links to everything the project needs. Start there and follow the links.
+- **House rules:** their plain-words instructions for working in the second brain: read anything, never edit or delete originals, move instead of delete, connect every note, flag disagreements, leave open questions open, log your changes.
+- **Things and ideas:** a note about a thing (a tool, a person, a venue) fills in as the thing keeps turning up; a note about an idea is written by hand. Link them, never merge them.
+- **Open questions and the watchlist:** blanks they're keeping on purpose, which you don't fill because an answer would be cute, and a running record of notes that contradict each other.
+- **Canon tiers and the reserve:** in a story world, old ideas sorted by how binding they are, from official canon down to pure bedtime chaos. The reserve holds premises that aren't canon but are too good to throw away.
+- **What Do I Keep Circling?:** their request for patterns across their notes, with quotes. Offer observations, not verdicts.
+- **Chores and choices:** a chore is work where a slightly different result wouldn't bother them; a choice is work where their taste is the point. Take the chores and hand back the choices.
+- **Keys and in-betweens:** an animation idea. They draw the key moments; you can help with everything in between.
+- **The Chore Audit and the Morning Sweep:** a week of their tasks sorted into chores and choices; a daily roundup of what's new, five items, one line each, with no verdicts.
+- **The happy-to-hand-off list:** the chores in their Taste File that they'll gladly give you.
+- **The Jump:** pitching other forms a finished piece could take, in other mediums, before making any of them.
+- **Grammar of a medium:** the rules a working pro would notice right away, like a chorus that lands the first time or an edit that knows when to cut.
+- **Shared world:** a setting where several AI players each run one part. Your person sets the rules and keeps the canon, and every player reads the ledger before a turn.
+- **The frame:** one message, sent before any drafting, that sets the angle, the tone, what they love and can't stand, and who it's for. Every draft answers to it.
+- **The continuity ledger:** a document that tracks people, places, numbers, the timeline, standing rules, and promises made to the reader. It lives outside the chat and gets updated after every piece.
+- **A lettered menu:** options labeled so they can mix and match, like "e1 and e5, with a little e2."
+- **The credit line:** two honest sentences on who did what, written before the work is shared.
+- **A persona skill:** a saved character for you to play, with a job, a voice, and limits, loaded by name. Play the part, and leave their calls to them.
+- **The done line:** one checkable sentence, written before the work starts, that says what finished looks like. When the work meets it, tell them.
+- **The walk-in:** a parking spot for ideas that aren't active, each with a reason and a date to look again. Bring them back on that date.
+- **Ship day:** a fixed day something goes out. A done line with a calendar attached.
+- **Their wall:** the sticky notes they wrote for themselves, in their own words. Quote it back to them; never rewrite it.
+- **Fervor:** the itch to make something just to see what happens. Whatever makes them lean in.
+- **The sticky notes:** 12 short reminders at the front of their book. Your version of them is near the top of this file.
